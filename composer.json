@@ -3,8 +3,8 @@
   "description": "sign base on jwt",
   "type": "library",
   "require": {
-    "namshi/jose": "^7.2",
-    "php": ">=5.5.9"
+    "namshi/jose": "^8.0",
+    "php": "^8.3"
   },
   "license": "MIT",
   "authors": [
